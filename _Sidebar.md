@@ -1,0 +1,20 @@
+## BossConsole
+
+- [Home](Home)
+- [Getting started](Getting-Started)
+- [Spaces and everyday use](Spaces-and-Everyday-Use)
+- [Live sessions and window sharing](Live-Sessions-and-Window-Sharing)
+- [Agents and MCP](Agents-and-MCP)
+- [Plugins](Plugins)
+- [CLI](CLI)
+- [Development and contributing](Development-and-Contributing)
+- [Security and privacy](Security-and-Privacy)
+- [Troubleshooting](Troubleshooting)
+
+## Open BOSS
+
+- [Live sessions — cli.risaboss.com](https://cli.risaboss.com/)
+- [Website — bossconsole.ai](https://bossconsole.ai/)
+- [Downloads](https://bossconsole.ai/downloads)
+- [Source code](https://github.com/risa-labs-inc/BossConsole)
+- [Report a bug](https://github.com/risa-labs-inc/BossConsole/issues)

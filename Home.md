@@ -39,4 +39,3 @@ The desktop app runs on **macOS, Windows, and Linux**. Its core is **Apache-2.0*
 ## Project links
 
 [Source code](https://github.com/risa-labs-inc/BossConsole) · [Downloads](https://bossconsole.ai/downloads) · [Release history](https://github.com/risa-labs-inc/BossConsole-Releases/releases) · [Issues](https://github.com/risa-labs-inc/BossConsole/issues) · [Detailed repository documentation](https://github.com/risa-labs-inc/BossConsole/tree/main/docs)
-
