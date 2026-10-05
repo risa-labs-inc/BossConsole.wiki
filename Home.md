@@ -1,0 +1,42 @@
+<img src="https://raw.githubusercontent.com/risa-labs-inc/BossConsole/main/docs/boss-logo.png" alt="BOSS" width="96" height="96">
+
+# BossConsole
+
+BossConsole is a native desktop workspace for AI agents and the people working with them. Bring a browser, terminal, editor, and plugins into one place; connect your preferred agent; choose the tools it can use; and inspect the results as they happen.
+
+The desktop app runs on **macOS, Windows, and Linux**. Its core is **Apache-2.0**, built with Kotlin and Compose Multiplatform on the JVM. Plugin availability and licenses can vary.
+
+## Start here
+
+1. [Install BossConsole and start your first session](Getting-Started).
+2. [Arrange tabs and panes into a Space](Spaces-and-Everyday-Use).
+3. [Connect an agent and manage its MCP tools](Agents-and-MCP).
+4. [Open your shared terminals and BossConsole windows at cli.risaboss.com](Live-Sessions-and-Window-Sharing).
+
+## The desktop and the web
+
+| Entry point | What you use it for |
+| --- | --- |
+| [bossconsole.ai](https://bossconsole.ai/) | Product overview, examples, and downloads. |
+| **BossConsole desktop app** | Work with your browser, terminals, files, agents, and plugins. |
+| [cli.risaboss.com](https://cli.risaboss.com/) | Sign in with your BOSS account to find and open live shared terminals and BossConsole windows. |
+| The **`boss` command** | Open desktop resources and inspect or invoke tools from a local shell. See the [CLI guide](CLI). |
+
+## Guides
+
+| Guide | Covers |
+| --- | --- |
+| [Getting started](Getting-Started) | Install, sign in, choose plugins, and begin working. |
+| [Spaces and everyday use](Spaces-and-Everyday-Use) | Tabs, splits, saved layouts, browser, terminal, and editor. |
+| [Live sessions and window sharing](Live-Sessions-and-Window-Sharing) | Same-account discovery, remote viewing/control, encryption, and sharing settings. |
+| [Agents and MCP](Agents-and-MCP) | Agent attachment, tool inventory, approvals, and access controls. |
+| [Plugins](Plugins) | Toolbox, plugin updates, and plugin development. |
+| [CLI](CLI) | The local `boss` command and agent harness. |
+| [Development and contributing](Development-and-Contributing) | Source setup, configuration, validation, and contribution workflow. |
+| [Security and privacy](Security-and-Privacy) | Tool governance, credentials, sharing boundaries, and vulnerability reports. |
+| [Troubleshooting](Troubleshooting) | Missing tools, sharing failures, and useful diagnostics. |
+
+## Project links
+
+[Source code](https://github.com/risa-labs-inc/BossConsole) · [Downloads](https://bossconsole.ai/downloads) · [Release history](https://github.com/risa-labs-inc/BossConsole-Releases/releases) · [Issues](https://github.com/risa-labs-inc/BossConsole/issues) · [Detailed repository documentation](https://github.com/risa-labs-inc/BossConsole/tree/main/docs)
+
