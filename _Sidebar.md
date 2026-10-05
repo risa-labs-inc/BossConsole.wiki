@@ -1,12 +1,19 @@
-## BossConsole
+## Start here
 
 - [Home](Home)
+- [Product walkthrough](Product-Walkthrough)
 - [Getting started](Getting-Started)
+
+## Work in BOSS
+
 - [Spaces and everyday use](Spaces-and-Everyday-Use)
-- [Live sessions and window sharing](Live-Sessions-and-Window-Sharing)
 - [Agents and MCP](Agents-and-MCP)
 - [Plugins](Plugins)
+- [Live sessions and window sharing](Live-Sessions-and-Window-Sharing)
 - [CLI](CLI)
+
+## Build and operate
+
 - [Development and contributing](Development-and-Contributing)
 - [Security and privacy](Security-and-Privacy)
 - [Troubleshooting](Troubleshooting)

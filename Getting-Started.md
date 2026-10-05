@@ -28,6 +28,12 @@ Pick the installer matching your system architecture. The [README download table
 
 The external agent CLI must be installed separately. BossConsole supports attachment workflows for Claude Code, Codex, Gemini CLI, and OpenCode; you can also use compatible MCP clients.
 
+### Choose your starting tools
+
+[![BossConsole development setup with browser, editor, terminal, and agent plugins selected](https://raw.githubusercontent.com/wiki/risa-labs-inc/BossConsole/images/plugin-setup.png)](https://raw.githubusercontent.com/wiki/risa-labs-inc/BossConsole/images/plugin-setup.png)
+
+The setup wizard lets you review a suggested plugin selection before installing. This example is BOSS v9.5.32 on Linux, published on [risaboss.com](https://risaboss.com/product/2026-09/plugin-setup.png) in September 2026. Available plugins depend on version and account access. Click for full size.
+
 ## Use your session from another device
 
 Open [cli.risaboss.com](https://cli.risaboss.com/) and sign in with the host's BOSS account. The page separates **BossTerm live sessions** from **BossConsole live sessions**.
@@ -39,3 +45,7 @@ Terminals must have sharing active to appear. BossConsole window sharing starts 
 [Save your layout as a Space](Spaces-and-Everyday-Use) · [Install more plugins](Plugins) · [Learn the local CLI](CLI) · [Troubleshoot a missing feature](Troubleshooting)
 
 Source: [installation and agent setup in the README](https://github.com/risa-labs-inc/BossConsole#readme).
+
+---
+
+**Continue:** [Home](Home) · [← Product walkthrough](Product-Walkthrough) · [Spaces and everyday use →](Spaces-and-Everyday-Use)

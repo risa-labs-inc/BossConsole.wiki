@@ -36,3 +36,7 @@ See the [keyboard shortcuts reference](https://github.com/risa-labs-inc/BossCons
 Terminal sharing mirrors a terminal session. BossConsole window sharing mirrors a selected application window, including its visible browser, editor, terminal, and other panes. Choose the appropriate session in [Live Sessions](https://cli.risaboss.com/); see [Live sessions and window sharing](Live-Sessions-and-Window-Sharing).
 
 Sources: [core subsystems](https://github.com/risa-labs-inc/BossConsole/blob/main/docs/SUBSYSTEMS.md), [Space implementation notes](https://github.com/risa-labs-inc/BossConsole/blob/main/AGENTS.md).
+
+---
+
+**Continue:** [Home](Home) · [← Getting started](Getting-Started) · [Agents and MCP →](Agents-and-MCP)

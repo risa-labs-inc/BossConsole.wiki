@@ -1,10 +1,18 @@
-<img src="https://raw.githubusercontent.com/risa-labs-inc/BossConsole/main/docs/boss-logo.png" alt="BOSS" width="96" height="96">
-
 # BossConsole
 
 BossConsole is a native desktop workspace for AI agents and the people working with them. Bring a browser, terminal, editor, and plugins into one place; connect your preferred agent; choose the tools it can use; and inspect the results as they happen.
 
 The desktop app runs on **macOS, Windows, and Linux**. Its core is **Apache-2.0**, built with Kotlin and Compose Multiplatform on the JVM. Plugin availability and licenses can vary.
+
+## Watch BOSS
+
+[![Play the BOSS Console launch video](https://raw.githubusercontent.com/wiki/risa-labs-inc/BossConsole/images/boss-launch-poster.jpg)](https://bossconsole.ai/media/boss-launch.mp4)
+
+**[▶ Watch the 64-second launch film](https://bossconsole.ai/media/boss-launch.mp4)** · [Visual product walkthrough](Product-Walkthrough) · [Explore bossconsole.ai](https://bossconsole.ai/)
+
+The original launch film and poster from bossconsole.ai. Select the preview to open the video player.
+
+**[Download BOSS](https://bossconsole.ai/downloads)** · **[Start your first session](Getting-Started)** · **[Open live sessions](https://cli.risaboss.com/)**
 
 ## Start here
 
@@ -26,6 +34,7 @@ The desktop app runs on **macOS, Windows, and Linux**. Its core is **Apache-2.0*
 
 | Guide | Covers |
 | --- | --- |
+| [Product walkthrough](Product-Walkthrough) | Launch video and a visual tour of page context, approval, and results. |
 | [Getting started](Getting-Started) | Install, sign in, choose plugins, and begin working. |
 | [Spaces and everyday use](Spaces-and-Everyday-Use) | Tabs, splits, saved layouts, browser, terminal, and editor. |
 | [Live sessions and window sharing](Live-Sessions-and-Window-Sharing) | Same-account discovery, remote viewing/control, encryption, and sharing settings. |

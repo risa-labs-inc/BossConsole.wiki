@@ -1,0 +1,74 @@
+{
+  "origin": "https://risaboss.com/",
+  "copied_on": "2026-10-04",
+  "preserved_original_bytes": true,
+  "assets": [
+    {
+      "file": "fluck-context.png",
+      "source": "https://risaboss.com/product/fluck-context.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 146882,
+      "sha256": "2f3fe3bf128ded2203d27396e1fc676eea83667ccd62561485f59da75cd54ad1"
+    },
+    {
+      "file": "fluck-approval.png",
+      "source": "https://risaboss.com/product/fluck-approval.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 143333,
+      "sha256": "f3d81971b61c45d044949fd98efb057231736f88eeba6aa240b2f6eb0f94169c"
+    },
+    {
+      "file": "fluck-result.png",
+      "source": "https://risaboss.com/product/fluck-result.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 121710,
+      "sha256": "cf154924b33ce83b87c09649bb430263b07aafe530a9cdcf81fa691c7560de0c"
+    },
+    {
+      "file": "plugin-setup.png",
+      "source": "https://risaboss.com/product/2026-09/plugin-setup.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 122179,
+      "sha256": "2847b85b23c59236a99913cb39a8bffffd496aad9169f563be838e931f918811"
+    },
+    {
+      "file": "arcade-fluck.png",
+      "source": "https://risaboss.com/product/2026-09/arcade-fluck.png",
+      "width": 2940,
+      "height": 1912,
+      "bytes": 726563,
+      "sha256": "24a8915833a298ac76fa8da387e417e987caf25489795d87b21243f74cefe211"
+    },
+    {
+      "file": "boss-launch-poster.jpg",
+      "source": "https://bossconsole.ai/media/boss-launch-poster.jpg",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 217251,
+      "sha256": "a77cecfec678e149bd8b6c01d667ca2e40e10c5d5cd7d33cd2c1d620b4831c8e"
+    }
+  ],
+  "origins": [
+    "https://risaboss.com/",
+    "https://bossconsole.ai/"
+  ],
+  "videos": [
+    {
+      "title": "BOSS launch film",
+      "source": "https://bossconsole.ai/media/boss-launch.mp4",
+      "poster": "boss-launch-poster.jpg",
+      "content_type": "video/mp4",
+      "hosted_on": "Official product website",
+      "duration_seconds": 64.017007,
+      "width": 1920,
+      "height": 1080,
+      "frame_rate": 60,
+      "video_codec": "h264",
+      "audio_codec": "aac"
+    }
+  ]
+}

@@ -56,3 +56,7 @@ boss plugin link ./my-tools
 Build before linking. See [Plugins](Plugins) for the complete starter workflow.
 
 Source: [full CLI reference](https://github.com/risa-labs-inc/BossConsole/blob/main/docs/CLI.md), including arguments, JSON output, authentication, timeouts, completion, and plugin packs.
+
+---
+
+**Continue:** [Home](Home) · [← Live sessions and window sharing](Live-Sessions-and-Window-Sharing) · [Development and contributing →](Development-and-Contributing)

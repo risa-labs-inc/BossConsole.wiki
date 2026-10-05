@@ -67,3 +67,7 @@ Read [CONTRIBUTING.md](https://github.com/risa-labs-inc/BossConsole/blob/main/CO
 **PR creation is currently restricted to repository collaborators.** If GitHub does not let you open a PR, contact a maintainer about contribution access. This wiki does not change repository permissions.
 
 For ordinary bugs, use [GitHub Issues](https://github.com/risa-labs-inc/BossConsole/issues) with reproduction steps and diagnostics. For vulnerabilities, follow the [security policy](https://github.com/risa-labs-inc/BossConsole/blob/main/.github/SECURITY.md) and email `security@risalabs.ai` rather than filing a public issue.
+
+---
+
+**Continue:** [Home](Home) · [← The local `boss` CLI](CLI) · [Security and privacy →](Security-and-Privacy)

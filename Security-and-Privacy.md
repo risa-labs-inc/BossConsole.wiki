@@ -34,3 +34,7 @@ Store signatures bind a plugin's identity, version, and content. Verify the publ
 ## Report a vulnerability
 
 Email **[security@risalabs.ai](mailto:security@risalabs.ai)** with a description, reproduction steps, and impact. Do not publish sensitive exploit details in a public issue. The repository's [security policy](https://github.com/risa-labs-inc/BossConsole/blob/main/.github/SECURITY.md) is authoritative.
+
+---
+
+**Continue:** [Home](Home) · [← Development and contributing](Development-and-Contributing) · [Troubleshooting →](Troubleshooting)

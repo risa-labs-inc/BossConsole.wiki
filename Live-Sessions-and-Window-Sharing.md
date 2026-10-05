@@ -48,6 +48,23 @@ The shared window is an encrypted **video stream**, not a second browser loading
 
 The host publishes each shared window once to the **Cloudflare Realtime SFU**. Viewers subscribe to that publication; the host does not encode a separate video stream for each viewer. Video and control payloads use application-level encryption. The account backend is trusted for admission and key delivery; see [Security and privacy](Security-and-Privacy).
 
+```mermaid
+flowchart LR
+    Host["BossConsole host<br/>macOS 14+"] --> Capture["Capture selected window<br/>encode and encrypt"]
+    Capture -->|One publication per window| Relay["Cloudflare Realtime SFU"]
+    Relay -->|Encrypted video| Web["Web browser<br/>cli.risaboss.com"]
+    Relay -->|Encrypted video| Desktop["Another BossConsole"]
+    Web -->|Control while holding the lease| Relay
+    Desktop -->|Control while holding the lease| Relay
+    Relay -->|Encrypted input| Host
+    classDef boss fill:#15200e,stroke:#a3e635,color:#efffd6
+    classDef relay fill:#10252c,stroke:#2dd4bf,color:#e0ffff
+    class Host,Capture boss
+    class Relay relay
+```
+
+Same-account admission authorizes the viewers, and one controller lease authorizes remote input. The account/key registry is the control plane for this flow; the relay forwards the media and control payloads.
+
 The bottom bar shows connection state, received resolution, client and remote frame-rate/network measurements, **Fullscreen**, and **Disconnect**. When no frame is available, the viewer shows the BOSS placeholder. A hosted viewer returns to the session list after disconnect or an unrecoverable connection failure.
 
 ## Current scope
@@ -59,3 +76,7 @@ The share is scoped to BossConsole windows; it is not whole-display capture. Gue
 Terminal sharing has its own View/Control links and connection policy. Do not treat a terminal share link as a BossConsole window-sharing invitation.
 
 Sources: [sharing settings](https://github.com/risa-labs-inc/BossConsole/blob/main/composeApp/src/desktopMain/kotlin/ai/rever/boss/components/settings/sections/AppSharingSettings.kt), [media protocol](https://github.com/risa-labs-inc/BossConsole/blob/main/composeApp/src/desktopMain/resources/app-sharing/README.md), [sharing backend](https://github.com/risa-labs-inc/BossConsole/blob/main/supabase/functions/app-sharing/README.md).
+
+---
+
+**Continue:** [Home](Home) · [← Plugins](Plugins) · [The local `boss` CLI →](CLI)

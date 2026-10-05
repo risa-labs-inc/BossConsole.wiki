@@ -21,6 +21,16 @@ Read-only inspection and mutating actions have different policy treatment. Gover
 
 The **MCP access** menu provides controls for session trust, saved tool policies, and trusted plugins. These controls are distinct from the per-tool exposure switches in Toolbox.
 
+## Example: review an action and inspect the result
+
+[![Fluck Agent asking the operator to approve opening example.com](https://raw.githubusercontent.com/wiki/risa-labs-inc/BossConsole/images/fluck-approval.png)](https://raw.githubusercontent.com/wiki/risa-labs-inc/BossConsole/images/fluck-approval.png)
+
+In this captured Fluck Agent session, the operator can inspect a requested browser destination before allowing the action. This is the plugin's own approval interface; other clients and governed tools can use different approval flows. BOSS v9.5.19 on Linux, September 2026; [original screenshot](https://risaboss.com/product/fluck-approval.png).
+
+[![The approved destination open as a real browser tab in BossConsole](https://raw.githubusercontent.com/wiki/risa-labs-inc/BossConsole/images/fluck-result.png)](https://raw.githubusercontent.com/wiki/risa-labs-inc/BossConsole/images/fluck-result.png)
+
+The approved action opens a browser tab whose result the operator can inspect. Same captured session; [original screenshot](https://risaboss.com/product/fluck-result.png). Click either image to view its full resolution.
+
 ## YOLO mode
 
 YOLO mode skips ordinary approval prompts where the governing policy would ask. It does not override explicit denials, tool kill-switches, account permissions, or the separate approval requirement for secret-bearing governed calls. It is off at each launch.
@@ -44,3 +54,7 @@ boss mcp list
 See [CLI](CLI) for tool descriptions, invocation, and ledger inspection.
 
 Sources: [agent attachment](https://github.com/risa-labs-inc/BossConsole#run-any-ai-coding-agent), [MCP operator guide](https://github.com/risa-labs-inc/BossConsole/blob/main/docs/mcp-agentless-operators.md).
+
+---
+
+**Continue:** [Home](Home) · [← Spaces and everyday use](Spaces-and-Everyday-Use) · [Plugins →](Plugins)

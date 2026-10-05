@@ -56,3 +56,7 @@ Environment variables take precedence over system properties, which take precede
 For ordinary bugs, open an [issue](https://github.com/risa-labs-inc/BossConsole/issues) with reproduction steps, expected/actual behavior, versions, and sanitized diagnostics. For a vulnerability, email [security@risalabs.ai](mailto:security@risalabs.ai).
 
 Sources: [CLI diagnostics](https://github.com/risa-labs-inc/BossConsole/blob/main/docs/CLI.md), [sharing settings](https://github.com/risa-labs-inc/BossConsole/blob/main/composeApp/src/desktopMain/kotlin/ai/rever/boss/components/settings/sections/AppSharingSettings.kt).
+
+---
+
+**Continue:** [Home](Home) · [← Security and privacy](Security-and-Privacy)
