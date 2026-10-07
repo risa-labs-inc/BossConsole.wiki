@@ -14,6 +14,7 @@
 
 ## Build and operate
 
+- [Create and publish a plugin](Create-and-Publish-a-Plugin)
 - [Development and contributing](Development-and-Contributing)
 - [Security and privacy](Security-and-Privacy)
 - [Troubleshooting](Troubleshooting)

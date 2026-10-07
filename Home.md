@@ -40,6 +40,7 @@ The original launch film and poster from bossconsole.ai. Select the preview to o
 | [Live sessions and window sharing](Live-Sessions-and-Window-Sharing) | Same-account discovery, remote viewing/control, encryption, and sharing settings. |
 | [Agents and MCP](Agents-and-MCP) | Agent attachment, tool inventory, approvals, and access controls. |
 | [Plugins](Plugins) | Toolbox, plugin updates, and plugin development. |
+| [Create and publish a plugin](Create-and-Publish-a-Plugin) | Tool Creator, a coding agent, GitHub publishing, and your publish key. |
 | [CLI](CLI) | The local `boss` command and agent harness. |
 | [Development and contributing](Development-and-Contributing) | Source setup, configuration, validation, and contribution workflow. |
 | [Security and privacy](Security-and-Privacy) | Tool governance, credentials, sharing boundaries, and vulnerability reports. |

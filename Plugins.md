@@ -28,6 +28,14 @@ Arcade contributes a visible game surface and agent-callable tools. This capture
 
 ## Build a plugin
 
+Start with **Toolbox → Create → Tool Creator** to scaffold a plugin and launch a
+coding agent. Hosted BOSS gives ordinary users the publishing and key-creation
+permissions; refresh your session if the controls are missing. Follow
+**[Create and publish a plugin](Create-and-Publish-a-Plugin)** for GitHub setup,
+your own publish key, and release verification.
+
+### Developer CLI alternative
+
 The developer CLI can create a starter project:
 
 ```sh
