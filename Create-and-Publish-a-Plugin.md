@@ -1,7 +1,7 @@
 # Create and publish a plugin
 
 Build a workspace tool with **Tool Creator**, hand its implementation to a coding
-agent, and publish it through **GitHub Actions**. The [full authoring guide](https://github.com/risa-labs-inc/boss-plugins/blob/bcb4e217dd3abf4c0a81cb9205d262b28317b272/docs/create-and-publish.md)
+agent, and publish it through **GitHub Actions**. The [full authoring guide](https://github.com/risa-labs-inc/boss-plugins/blob/main/docs/create-and-publish.md)
 covers repository setup and release configuration.
 
 ## 1. Start in BOSS
@@ -41,7 +41,7 @@ under `risa-labs-inc` and installs its publish secret. It requires GitHub access
 to create repositories in that organisation.
 
 For your own account, turn that option off, create a public repository, and
-update the scaffold's repository URLs. Follow the [personal-repository steps](https://github.com/risa-labs-inc/boss-plugins/blob/bcb4e217dd3abf4c0a81cb9205d262b28317b272/docs/create-and-publish.md#3-connect-github-and-a-publish-key).
+update the scaffold's repository URLs. Follow the [personal-repository steps](https://github.com/risa-labs-inc/boss-plugins/blob/main/docs/create-and-publish.md#3-connect-github-and-a-publish-key).
 BOSS publishing rights and GitHub repository access are separate.
 
 Create your own `publish`-scoped key through Tool Creator or **Secret Manager**'s
@@ -65,4 +65,4 @@ versions; plugin ownership remains enforced. For a release already on GitHub,
 
 ---
 
-**Continue:** [Plugins](Plugins) · [Agents and MCP](Agents-and-MCP) · [Authoring details](https://github.com/risa-labs-inc/boss-plugins/blob/bcb4e217dd3abf4c0a81cb9205d262b28317b272/docs/create-and-publish.md)
+**Continue:** [Plugins](Plugins) · [Agents and MCP](Agents-and-MCP) · [Authoring details](https://github.com/risa-labs-inc/boss-plugins/blob/main/docs/create-and-publish.md)
